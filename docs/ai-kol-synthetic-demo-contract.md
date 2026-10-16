@@ -21,6 +21,9 @@ request, and one denied display-name/role claim.
 - Source permission denial always overrides an OpenClaw-side allow.
 - Focused tests cover unknown identity, cross-department sensitive access,
   out-of-scope fields, path traversal, scoped grants, and expired grants.
+- Allowed and denied answers remain natural and do not repeat a synthetic-data
+  disclaimer inside the dialogue. The activation message and published image
+  caption disclose that the isolated demo uses synthetic data.
 
 ## Rollback
 
