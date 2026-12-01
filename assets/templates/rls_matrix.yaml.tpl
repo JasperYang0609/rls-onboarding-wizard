@@ -61,6 +61,11 @@ data_layers:
     label: 部門敏感
     unauthorized_reply: "這份資料需要主管或資料負責人先同意，我現在不能直接提供。你可以請主管授權，或讓我幫你整理一份不含敏感內容的摘要。"
 
+# Each source entry must classify one exact resource and its readable fields.
+# Paths are relative to the generated client package and are returned only
+# after an ALLOW decision.
+company_shared_sources: []
+
 # Example person fields:
 # - person_key: person-001
 #   status: active # active | pending_id | revoked
