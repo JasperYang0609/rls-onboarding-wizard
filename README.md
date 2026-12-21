@@ -1,5 +1,18 @@
 # OpenClaw RLS Onboarding Wizard
 
+## 客戶直接安裝 · install-2026.12.21
+
+在要使用的 OpenClaw 工作區安裝（需 Git，工具腳本使用 Python 3）。先核對來源，以下兩行分別為安裝和檢查：
+
+```sh
+openclaw skills install git:JasperYang0609/rls-onboarding-wizard@install-2026.12.21
+openclaw skills info rls-onboarding-wizard
+```
+
+`skills info` 應顯示可用且來源為目前工作區。若已有同名技能，先停下來備份原目錄與設定，再由管理員確認升級；不要強制覆蓋。Git 版不會自動追蹤新版本。
+
+新對話可說：「使用 RLS 精靈為範例公司建立唯讀權限草案，未確認的人員一律拒絕。」這是導入文件與測試工具，不會修改資料庫、雲端文件或 Discord 權限。
+
 Generate a reusable read-access onboarding package for an OpenClaw deployment.
 
 The package maps verified Discord/OpenClaw sender IDs to people, departments, roles, and three data layers. It also creates positive and negative test checklists for launch, transfer, and offboarding.
@@ -28,14 +41,6 @@ Display names, nicknames, email addresses, and plain-text mentions are not autho
 - `company_shared`: verified internal members and AI consultants
 - `department_general`: members of that department; AI consultants only while assigned to that department
 - `department_sensitive`: executive owner, that department's lead, or an active, precisely scoped, time-bounded grant approved by one of those roles
-
-## Install
-
-```bash
-git clone https://github.com/JasperYang0609/rls-onboarding-wizard.git \
-  ~/.openclaw/workspace/skills/rls-onboarding-wizard
-openclaw skills check
-```
 
 ## Generate a starter package
 
